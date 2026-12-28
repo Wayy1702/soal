@@ -1,0 +1,947 @@
+JUDUL: SKD CPNS Paket 2
+WAKTU: 100
+
+1. [TWK] Lambang sila pertama Pancasila adalah ...
+A. rantai
+B. kepala banteng
+C. pohon beringin
+D. padi dan kapas
+E. bintang
+KUNCI: E
+BAHAS: Bintang melambangkan Ketuhanan.
+
+2. [TWK] Sila kedua Pancasila dilambangkan dengan ...
+A. kepala banteng
+B. bintang
+C. padi dan kapas
+D. rantai emas
+E. pohon beringin
+KUNCI: D
+BAHAS: Rantai melambangkan kemanusiaan.
+
+3. [TWK] Pengakuan persamaan derajat sesama manusia mencerminkan sila ke ...
+A. dua
+B. lima
+C. satu
+D. tiga
+E. empat
+KUNCI: A
+BAHAS: Kemanusiaan yang adil dan beradab.
+
+4. [TWK] Suka bekerja keras dan menghargai hak orang lain mencerminkan sila ke ...
+A. satu
+B. empat
+C. lima
+D. dua
+E. tiga
+KUNCI: C
+BAHAS: Keadilan sosial.
+
+5. [TWK] Jumlah anggota Panitia Sembilan adalah sembilan orang, diketuai oleh ...
+A. Radjiman Wedyodiningrat
+B. A.A. Maramis
+C. Soekarno
+D. Mohammad Hatta
+E. Mohammad Yamin
+KUNCI: C
+BAHAS: Soekarno menjadi ketua.
+
+6. [TWK] PPKI diketuai oleh ...
+A. Soekarno
+B. Soepomo
+C. Sutan Sjahrir
+D. Ahmad Soebardjo
+E. Radjiman Wedyodiningrat
+KUNCI: A
+BAHAS: Wakilnya Mohammad Hatta.
+
+7. [TWK] Alinea pertama Pembukaan UUD 1945 menegaskan bahwa ...
+A. kemerdekaan adalah hak segala bangsa
+B. negara berkedaulatan rakyat
+C. perjuangan telah sampai di gerbang kemerdekaan
+D. tujuan negara mencerdaskan bangsa
+E. kemerdekaan berkat rahmat Allah
+KUNCI: A
+BAHAS: Alinea pertama berisi prinsip antipenjajahan.
+
+8. [TWK] Tujuan negara tercantum dalam Pembukaan UUD 1945 alinea ke ...
+A. tiga
+B. lima
+C. empat
+D. dua
+E. satu
+KUNCI: C
+BAHAS: Melindungi, memajukan, mencerdaskan, ikut menertibkan dunia.
+
+9. [TWK] Negara Indonesia adalah negara hukum, diatur dalam Pasal ...
+A. 2 ayat (3)
+B. 1 ayat (1)
+C. 1 ayat (3)
+D. 1 ayat (2)
+E. 3 ayat (3)
+KUNCI: C
+BAHAS: Hasil amendemen.
+
+10. [TWK] Presiden memegang kekuasaan pemerintahan menurut UUD, diatur dalam Pasal ...
+A. 20 ayat (1)
+B. 4 ayat (1)
+C. 10
+D. 5 ayat (1)
+E. 6 ayat (1)
+KUNCI: B
+BAHAS: Pasal 4 ayat (1).
+
+11. [TWK] Kekuasaan membentuk undang-undang dipegang oleh ...
+A. MPR
+B. DPD
+C. DPR
+D. Mahkamah Agung
+E. Presiden
+KUNCI: C
+BAHAS: Pasal 20 ayat (1).
+
+12. [TWK] Grasi dan rehabilitasi diberikan Presiden dengan pertimbangan ...
+A. MPR
+B. Mahkamah Konstitusi
+C. Komisi Yudisial
+D. DPR
+E. Mahkamah Agung
+KUNCI: E
+BAHAS: Pasal 14 ayat (1).
+
+13. [TWK] Amnesti dan abolisi diberikan Presiden dengan pertimbangan ...
+A. DPD
+B. BPK
+C. Mahkamah Agung
+D. DPR
+E. MPR
+KUNCI: D
+BAHAS: Pasal 14 ayat (2).
+
+14. [TWK] Hakim agung diusulkan kepada DPR oleh ...
+A. Mahkamah Konstitusi
+B. MPR
+C. Komisi Yudisial
+D. BPK
+E. Presiden
+KUNCI: C
+BAHAS: Pasal 24A ayat (3).
+
+15. [TWK] Jumlah hakim konstitusi adalah ...
+A. 15 orang
+B. 5 orang
+C. 7 orang
+D. 11 orang
+E. 9 orang
+KUNCI: E
+BAHAS: Pasal 24C ayat (3).
+
+16. [TWK] Pertahanan dan keamanan negara diatur dalam Pasal ...
+A. 27
+B. 33
+C. 28
+D. 31
+E. 30
+KUNCI: E
+BAHAS: Pasal 30.
+
+17. [TWK] Perekonomian disusun sebagai usaha bersama berdasar asas kekeluargaan, diatur dalam Pasal ...
+A. 32
+B. 23
+C. 33
+D. 34
+E. 31
+KUNCI: C
+BAHAS: Pasal 33 ayat (1).
+
+18. [TWK] Bendera Negara Indonesia diatur dalam UUD 1945 Pasal ...
+A. 35
+B. 36
+C. 36B
+D. 36A
+E. 37
+KUNCI: A
+BAHAS: Pasal 35.
+
+19. [TWK] Lagu kebangsaan Indonesia Raya diciptakan oleh ...
+A. W.R. Supratman
+B. Ismail Marzuki
+C. H. Mutahar
+D. Kusbini
+E. C. Simanjuntak
+KUNCI: A
+BAHAS: Diperdengarkan pada Kongres Pemuda 1928.
+
+20. [TWK] Sumpah Palapa diucapkan oleh ...
+A. Raden Wijaya
+B. Balaputradewa
+C. Airlangga
+D. Hayam Wuruk
+E. Gajah Mada
+KUNCI: E
+BAHAS: Mahapatih Majapahit.
+
+21. [TWK] Pendiri Taman Siswa adalah ...
+A. Ahmad Dahlan
+B. Dewi Sartika
+C. Hasyim Asy'ari
+D. Ki Hajar Dewantara
+E. Sutomo
+KUNCI: D
+BAHAS: Didirikan tahun 1922.
+
+22. [TWK] Proklamasi dibacakan di Jalan Pegangsaan Timur nomor ...
+A. 45
+B. 65
+C. 56
+D. 1
+E. 17
+KUNCI: C
+BAHAS: Rumah Soekarno.
+
+23. [TWK] Ibu negara yang menjahit bendera pusaka adalah ...
+A. Rahmi Hatta
+B. Dewi Sartika
+C. Fatmawati
+D. Hartini
+E. Inggit Garnasih
+KUNCI: C
+BAHAS: Bendera dijahit Fatmawati.
+
+24. [TWK] Pertempuran 10 November 1945 terjadi di ...
+A. Semarang
+B. Ambarawa
+C. Surabaya
+D. Medan
+E. Bandung
+KUNCI: C
+BAHAS: Diperingati sebagai Hari Pahlawan.
+
+25. [TWK] ASEAN didirikan pada tanggal ...
+A. 18 April 1955
+B. 1 September 1961
+C. 8 Agustus 1967
+D. 17 Agustus 1967
+E. 24 Oktober 1945
+KUNCI: C
+BAHAS: Melalui Deklarasi Bangkok.
+
+26. [TWK] Gotong royong membersihkan lingkungan merupakan wujud ...
+A. sikap primordial
+B. kepentingan golongan
+C. persatuan dan kepedulian sosial
+D. sikap individualis
+E. persaingan antarwarga
+KUNCI: C
+BAHAS: Pengamalan nilai Pancasila.
+
+27. [TWK] Paham yang mengunggulkan suku sendiri dan merendahkan suku lain disebut ...
+A. nasionalisme
+B. pluralisme
+C. toleransi
+D. akulturasi
+E. etnosentrisme
+KUNCI: E
+BAHAS: Etnosentrisme mengancam persatuan.
+
+28. [TWK] Sikap ASN yang menunjukkan integritas adalah ...
+A. mendahulukan kenalan
+B. menitip absen
+C. menerima hadiah setelah layanan
+D. menolak gratifikasi
+E. memakai aset kantor untuk usaha
+KUNCI: D
+BAHAS: Integritas berarti jujur dan konsisten.
+
+29. [TWK] Penulisan kata baku yang benar adalah ...
+A. kwalitas
+B. kualitas
+C. jadual
+D. ijin
+E. sistim
+KUNCI: B
+BAHAS: Baku: kualitas, sistem, izin, jadwal.
+
+30. [TWK] Kalimat efektif di bawah ini adalah ...
+A. Kepada peserta diharapkan untuk dapat agar hadir.
+B. Peserta mereka diharapkan hadirnya.
+C. Bagi semua peserta-peserta harap hadir.
+D. Peserta diharapkan hadir tepat waktu.
+E. Para peserta-peserta diharapkan hadir.
+KUNCI: D
+BAHAS: Tidak berlebihan dan jelas subjeknya.
+
+31. [TIU] 7, 14, 21, 28, ...
+A. 34
+B. 36
+C. 35
+D. 42
+E. 32
+KUNCI: C
+BAHAS: Ditambah 7.
+
+32. [TIU] 2, 4, 8, 16, 32, ...
+A. 64
+B. 60
+C. 96
+D. 56
+E. 48
+KUNCI: A
+BAHAS: Dikali 2.
+
+33. [TIU] 81, 64, 49, 36, ...
+A. 27
+B. 16
+C. 25
+D. 24
+E. 30
+KUNCI: C
+BAHAS: Kuadrat menurun.
+
+34. [TIU] 3, 4, 6, 9, 13, ...
+A. 16
+B. 17
+C. 19
+D. 22
+E. 18
+KUNCI: E
+BAHAS: Selisih 1, 2, 3, 4, 5.
+
+35. [TIU] 1, 8, 27, 64, ...
+A. 121
+B. 81
+C. 100
+D. 125
+E. 216
+KUNCI: D
+BAHAS: Bilangan pangkat tiga.
+
+36. [TIU] 4, 7, 13, 25, ...
+A. 37
+B. 50
+C. 49
+D. 45
+E. 52
+KUNCI: C
+BAHAS: Selisih 3, 6, 12, 24.
+
+37. [TIU] 20, 3, 18, 6, 16, 9, ...
+A. 14
+B. 15
+C. 12
+D. 18
+E. 13
+KUNCI: A
+BAHAS: Deret ganjil turun 2.
+
+38. [TIU] Z, X, V, T, ...
+A. U
+B. S
+C. Q
+D. R
+E. P
+KUNCI: D
+BAHAS: Mundur dua huruf.
+
+39. [TIU] 40% dari 350 adalah ...
+A. 175
+B. 130
+C. 150
+D. 140
+E. 120
+KUNCI: D
+BAHAS: 0,4 x 350.
+
+40. [TIU] 5/6 - 1/4 = ...
+A. 2/3
+B. 4/2
+C. 3/4
+D. 1/2
+E. 7/12
+KUNCI: E
+BAHAS: 10/12 - 3/12.
+
+41. [TIU] 2,5 x 2,5 = ...
+A. 62,5
+B. 6,25
+C. 6,5
+D. 5,25
+E. 5
+KUNCI: B
+BAHAS: Kuadrat 2,5.
+
+42. [TIU] 999 x 7 = ...
+A. 7993
+B. 6903
+C. 6793
+D. 6993
+E. 7003
+KUNCI: D
+BAHAS: 7000 - 7.
+
+43. [TIU] Jika 5x - 9 = 36, maka x = ...
+A. 45
+B. 8
+C. 9
+D. 7
+E. 10
+KUNCI: C
+BAHAS: 5x = 45.
+
+44. [TIU] Rata-rata 4 bilangan adalah 15. Jumlahnya ...
+A. 45
+B. 50
+C. 60
+D. 75
+E. 19
+KUNCI: C
+BAHAS: 4 x 15.
+
+45. [TIU] Harga naik 20% dari Rp150.000 menjadi ...
+A. Rp120.000
+B. Rp180.000
+C. Rp175.000
+D. Rp170.000
+E. Rp200.000
+KUNCI: B
+BAHAS: 120% x 150.000.
+
+46. [TIU] 8 keran mengisi bak dalam 6 menit. Dengan 12 keran, waktunya ...
+A. 9 menit
+B. 8 menit
+C. 3 menit
+D. 4 menit
+E. 5 menit
+KUNCI: D
+BAHAS: 48 dibagi 12.
+
+47. [TIU] Kecepatan 72 km/jam sama dengan ...
+A. 20 m/detik
+B. 72 m/detik
+C. 18 m/detik
+D. 12 m/detik
+E. 25 m/detik
+KUNCI: A
+BAHAS: 72.000 m dibagi 3.600.
+
+48. [TIU] Skala peta 1 : 50.000. Jarak 4 cm mewakili ...
+A. 0,2 km
+B. 4 km
+C. 5 km
+D. 20 km
+E. 2 km
+KUNCI: E
+BAHAS: 200.000 cm.
+
+49. [TIU] Keliling persegi panjang 30 cm, panjangnya 9 cm. Luasnya ...
+A. 81 cm2
+B. 45 cm2
+C. 270 cm2
+D. 63 cm2
+E. 54 cm2
+KUNCI: E
+BAHAS: Lebar 6 cm.
+
+50. [TIU] Simpanan Rp2.000.000 berbunga 6% per tahun. Bunga tunggal 6 bulan ...
+A. Rp120.000
+B. Rp12.000
+C. Rp100.000
+D. Rp60.000
+E. Rp600.000
+KUNCI: D
+BAHAS: Setengah dari 120.000.
+
+51. [TIU] Mata : Melihat = Telinga : ...
+A. Meraba
+B. Berbicara
+C. Kepala
+D. Mencium
+E. Mendengar
+KUNCI: E
+BAHAS: Organ dan fungsinya.
+
+52. [TIU] Petani : Sawah = Nelayan : ...
+A. Perahu
+B. Ikan
+C. Laut
+D. Jala
+E. Pasar
+KUNCI: C
+BAHAS: Tempat bekerja.
+
+53. [TIU] Bensin : Mobil = Makanan : ...
+A. Sendok
+B. Piring
+C. Pasar
+D. Dapur
+E. Manusia
+KUNCI: E
+BAHAS: Sumber tenaga.
+
+54. [TIU] Lawan kata OPTIMIS adalah ...
+A. realistis
+B. semangat
+C. pesimis
+D. berani
+E. yakin
+KUNCI: C
+BAHAS: Pesimis berarti tidak berpengharapan.
+
+55. [TIU] Persamaan kata KOLABORASI adalah ...
+A. persaingan
+B. kerja sama
+C. pertentangan
+D. pemisahan
+E. pengawasan
+KUNCI: B
+BAHAS: Kolaborasi berarti bekerja sama.
+
+56. [TIU] Semua guru adalah pendidik. Pak Ali seorang guru. Maka ...
+A. Tidak dapat disimpulkan
+B. Semua pendidik guru
+C. Pak Ali kepala sekolah
+D. Pak Ali bukan pendidik
+E. Pak Ali pendidik
+KUNCI: E
+BAHAS: Silogisme.
+
+57. [TIU] Jika lampu mati, ruangan gelap. Ruangan tidak gelap. Maka ...
+A. lampu tidak mati
+B. lampu mati
+C. lampu rusak
+D. ruangan kosong
+E. hari masih pagi
+KUNCI: A
+BAHAS: Modus tollens.
+
+58. [TIU] Semua burung bertelur. Sebagian hewan bertelur dapat berenang. Kesimpulan yang pasti benar ...
+A. Sebagian burung dapat berenang
+B. Tidak ada burung yang berenang
+C. Semua hewan bertelur adalah burung
+D. Semua burung bertelur
+E. Semua burung dapat berenang
+KUNCI: D
+BAHAS: Premis kedua tidak menyebut burung.
+
+59. [TIU] Jika belajar, maka paham. Ani belajar. Maka ...
+A. Ani paham
+B. Ani mengajar
+C. Ani tidak paham
+D. Ani mungkin lupa
+E. Semua orang paham
+KUNCI: A
+BAHAS: Modus ponens.
+
+60. [TIU] Lina lebih tua dari Maya. Nina lebih muda dari Maya. Oki lebih tua dari Lina. Yang paling tua ...
+A. Tidak bisa ditentukan
+B. Lina
+C. Oki
+D. Nina
+E. Maya
+KUNCI: C
+BAHAS: Oki > Lina > Maya > Nina.
+
+61. [TIU] Lima orang duduk berderet. A paling kiri, E paling kanan, C di tengah, B di sebelah A. Posisi D ...
+A. antara A dan B
+B. di kanan E
+C. di kiri A
+D. antara B dan C
+E. antara C dan E
+KUNCI: E
+BAHAS: Urutan A, B, C, D, E.
+
+62. [TIU] Hari ini Jumat. 45 hari lagi adalah hari ...
+A. Rabu
+B. Selasa
+C. Sabtu
+D. Senin
+E. Minggu
+KUNCI: D
+BAHAS: 45 dibagi 7 bersisa 3.
+
+63. [TIU] Dua koin dilempar. Peluang keduanya angka ...
+A. 3/4
+B. 1/3
+C. 1/4
+D. 2/3
+E. 1/2
+KUNCI: C
+BAHAS: Satu dari empat kemungkinan.
+
+64. [TIU] Jika p = 6 dan q = 2, nilai 3p - 4q = ...
+A. 10
+B. 12
+C. 14
+D. 8
+E. 26
+KUNCI: A
+BAHAS: 18 - 8.
+
+65. [TIU] Selisih umur kakak dan adik 5 tahun, jumlahnya 31 tahun. Umur kakak ...
+A. 18 tahun
+B. 26 tahun
+C. 13 tahun
+D. 16 tahun
+E. 21 tahun
+KUNCI: A
+BAHAS: (31 + 5) dibagi 2.
+
+66. [TKP] Loket akan tutup, pemohon datang tergesa. Sikap Anda ...
+A. Menerima berkas untuk diproses besok
+B. Melayani selama masih sesuai jam dan memberi informasi jelas
+C. Meminta datang besok
+D. Menyuruhnya ke loket lain
+E. Langsung menutup loket
+KUNCI: A=4 B=5 C=3 D=2 E=1
+
+67. [TKP] Pemohon tidak paham bahasa Indonesia dengan baik. Sikap Anda ...
+A. Memberi brosur
+B. Menjelaskan pelan dengan contoh
+C. Meminta ia datang bersama keluarga
+D. Mengabaikannya
+E. Meminta bantuan penerjemah atau rekan sambil tetap ramah
+KUNCI: A=3 B=4 C=2 D=1 E=5
+
+68. [TKP] Anda diminta memanipulasi angka laporan. Sikap Anda ...
+A. Menunda pengerjaan
+B. Menolak dengan menjelaskan risikonya
+C. Menolak dan melapor lewat saluran resmi
+D. Meminta orang lain melakukannya
+E. Menuruti saja
+KUNCI: A=3 B=4 C=5 D=2 E=1
+
+69. [TKP] Ada kiriman bingkisan dari rekanan proyek. Sikap Anda ...
+A. Menyimpan sambil bertanya ke rekan
+B. Mengembalikan
+C. Membagikannya ke tim
+D. Menerimanya
+E. Mengembalikan dan melaporkan ke unit pengendali gratifikasi
+KUNCI: A=3 B=4 C=2 D=1 E=5
+
+70. [TKP] Rekan memakai akun Anda tanpa izin. Sikap Anda ...
+A. Mengganti sandi dan menegur
+B. Membiarkan bila tidak rugi
+C. Menegur, mengganti sandi, dan memberi tahu pihak terkait
+D. Mengganti sandi saja
+E. Balas memakai akunnya
+KUNCI: A=4 B=2 C=5 D=3 E=1
+
+71. [TKP] Tugas Anda bertumpuk dari dua atasan. Sikap Anda ...
+A. Menunggu ditagih
+B. Menyusun prioritas sendiri
+C. Mengomunikasikan prioritas kepada keduanya
+D. Mengerjakan yang termudah
+E. Menolak salah satu
+KUNCI: A=2 B=4 C=5 D=3 E=1
+
+72. [TKP] Laporan Anda dikoreksi berkali-kali. Sikap Anda ...
+A. Marah
+B. Meminta rekan mengerjakannya
+C. Meminta contoh laporan yang baik
+D. Memperbaiki seadanya
+E. Mempelajari pola kesalahan dan memperbaikinya
+KUNCI: A=1 B=2 C=4 D=3 E=5
+
+73. [TKP] Tim memakai cara kerja yang lambat. Sikap Anda ...
+A. Memperbaiki bagian sendiri
+B. Membicarakannya dalam rapat
+C. Mengikuti saja
+D. Mengeluh terus
+E. Mengusulkan perbaikan disertai uji coba
+KUNCI: A=3 B=4 C=2 D=1 E=5
+
+74. [TKP] Anda dipindahkan ke unit baru. Sikap Anda ...
+A. Segera mempelajari tugas dan mengenal tim
+B. Mengajukan pindah lagi
+C. Menunggu diarahkan
+D. Membandingkan dengan unit lama
+E. Membaca pedoman unit
+KUNCI: A=5 B=1 C=3 D=2 E=4
+
+75. [TKP] Rekan tampak murung dan kinerjanya turun. Sikap Anda ...
+A. Menegurnya di depan tim
+B. Menanyakan dengan empati dan menawarkan bantuan
+C. Memberi tahu atasan
+D. Menunggu ia bercerita
+E. Menawarkan bantuan tugas
+KUNCI: A=1 B=5 C=3 D=2 E=4
+
+76. [TKP] Warga memprotes biaya yang sebenarnya resmi. Sikap Anda ...
+A. Mengarahkan ke papan pengumuman
+B. Menyuruhnya tidak usah mengurus
+C. Menunjukkan dasar aturan dengan sabar
+D. Meminta bertanya ke atasan
+E. Menjelaskan singkat
+KUNCI: A=3 B=1 C=5 D=2 E=4
+
+77. [TKP] Anda melihat pungutan liar di unit Anda. Sikap Anda ...
+A. Ikut memungut
+B. Pura-pura tidak tahu
+C. Mengingatkan pelakunya
+D. Bercerita kepada rekan dekat
+E. Melapor lewat saluran pengaduan resmi
+KUNCI: A=1 B=2 C=4 D=3 E=5
+
+78. [TKP] Acara kantor melibatkan budaya daerah lain. Sikap Anda ...
+A. Ikut serta dan mempelajari maknanya
+B. Mengejeknya
+C. Tidak hadir
+D. Hadir dan menghargai
+E. Hadir sebentar
+KUNCI: A=5 B=1 C=2 D=4 E=3
+
+79. [TKP] Rekan meminta diabsenkan. Sikap Anda ...
+A. Membantu sekali saja
+B. Menolak
+C. Menyarankan ia mencari orang lain
+D. Menolak sopan dan menjelaskan aturannya
+E. Selalu membantu
+KUNCI: A=2 B=4 C=3 D=5 E=1
+
+80. [TKP] Anda lupa janji bertemu pemohon. Sikap Anda ...
+A. Meminta maaf dan segera menjadwalkan ulang
+B. Menunggu ia menghubungi
+C. Mengabaikan
+D. Memberi alasan yang dibuat-buat
+E. Meminta rekan melayaninya lalu meminta maaf
+KUNCI: A=5 B=3 C=1 D=2 E=4
+
+81. [TKP] Anggaran kegiatan dikurangi. Sikap Anda ...
+A. Menunggu arahan
+B. Mengurangi porsi kegiatan secara merata
+C. Menyusun ulang prioritas agar tujuan tetap tercapai
+D. Menunda seluruh kegiatan
+E. Menambah dana dari sumber tidak resmi
+KUNCI: A=3 B=4 C=5 D=2 E=1
+
+82. [TKP] Anda diminta presentasi mendadak. Sikap Anda ...
+A. Meminta diganti
+B. Meminta waktu singkat untuk bersiap
+C. Menolak
+D. Menyiapkan poin utama dan menyampaikannya sebaik mungkin
+E. Mengajak rekan mendampingi
+KUNCI: A=2 B=4 C=1 D=5 E=3
+
+83. [TKP] Rekan mengambil ide Anda dalam rapat. Sikap Anda ...
+A. Menyampaikan baik-baik dan menambahkan rincian ide
+B. Membicarakannya secara pribadi setelah rapat
+C. Diam saja
+D. Menyerangnya di rapat
+E. Menceritakannya ke rekan lain
+KUNCI: A=5 B=4 C=3 D=1 E=2
+
+84. [TKP] Sistem daring lambat dan pemohon menumpuk. Sikap Anda ...
+A. Meminta mereka kembali besok
+B. Menghubungi teknisi
+C. Membiarkan
+D. Meminta mereka menunggu
+E. Memberi informasi, mengatur antrean, dan menghubungi teknisi
+KUNCI: A=2 B=4 C=1 D=3 E=5
+
+85. [TKP] Anda menerima instruksi yang kurang jelas. Sikap Anda ...
+A. Mengerjakan sesuai tafsiran sendiri
+B. Bertanya kepada rekan
+C. Tidak mengerjakan
+D. Menunggu instruksi ulang
+E. Menanyakan tujuan dan batas waktunya kepada atasan
+KUNCI: A=3 B=4 C=1 D=2 E=5
+
+86. [TKP] Lingkungan kerja terbagi dalam kelompok-kelompok. Sikap Anda ...
+A. Ikut kelompok terbesar
+B. Tetap netral dan ramah
+C. Bergaul dengan semua dan mendorong kerja sama
+D. Memperkeruh
+E. Fokus bekerja sendiri
+KUNCI: A=2 B=4 C=5 D=1 E=3
+
+87. [TKP] Ibu hamil berdiri di antrean panjang. Sikap Anda ...
+A. Mencarikan tempat duduk
+B. Meminta antrean memberi jalan
+C. Membiarkan
+D. Menunggu ia meminta
+E. Mendahulukannya sesuai ketentuan layanan prioritas
+KUNCI: A=4 B=3 C=1 D=2 E=5
+
+88. [TKP] Anda menemukan dompet di ruang layanan. Sikap Anda ...
+A. Menyerahkan ke keamanan
+B. Membiarkan di tempat
+C. Menyimpan sambil menunggu dicari
+D. Menyerahkan ke petugas dan mengumumkannya
+E. Mengambil isinya
+KUNCI: A=4 B=2 C=3 D=5 E=1
+
+89. [TKP] Atasan keliru dalam paparan. Sikap Anda ...
+A. Menertawakannya
+B. Memberi tahu rekan
+C. Diam saja
+D. Memberi tahu dengan sopan pada waktu yang tepat
+E. Menyampaikan lewat catatan
+KUNCI: A=1 B=3 C=2 D=5 E=4
+
+90. [TKP] Pelatihan wajib bentrok dengan pekerjaan rutin. Sikap Anda ...
+A. Mengirim pengganti
+B. Mengatur jadwal dan menyerahterimakan tugas
+C. Meminta jadwal lain
+D. Tidak ikut
+E. Mengikuti sambil mengerjakan tugas
+KUNCI: A=2 B=5 C=3 D=1 E=4
+
+91. [TKP] Rekan difabel bergabung di tim. Sikap Anda ...
+A. Membantu bila diminta
+B. Memberi tugas yang sangat ringan saja
+C. Menjaga jarak
+D. Meminta ia dipindah
+E. Menanyakan kebutuhannya dan bekerja setara
+KUNCI: A=4 B=3 C=2 D=1 E=5
+
+92. [TKP] Anda diminta berkomentar soal politik sebagai pegawai. Sikap Anda ...
+A. Mengalihkan topik
+B. Berkampanye
+C. Menjawab normatif
+D. Menyebut pilihan pribadi
+E. Menolak halus demi netralitas
+KUNCI: A=4 B=1 C=3 D=2 E=5
+
+93. [TKP] Target baru jauh lebih tinggi. Sikap Anda ...
+A. Mengerjakan seperti biasa
+B. Bekerja lebih keras
+C. Meminta target diturunkan
+D. Menyusun rencana bertahap dan memantau hasil
+E. Menyerah
+KUNCI: A=2 B=4 C=3 D=5 E=1
+
+94. [TKP] Anda punya waktu luang di kantor. Sikap Anda ...
+A. Membaca aturan terkait tugas
+B. Bermain ponsel
+C. Keluar kantor tanpa izin
+D. Menyiapkan pekerjaan berikutnya atau membantu rekan
+E. Menunggu tugas
+KUNCI: A=4 B=2 C=1 D=5 E=3
+
+95. [TKP] Pemohon berterima kasih dengan memberi uang. Sikap Anda ...
+A. Menerima bila sedikit
+B. Menyuruhnya memasukkan ke kas tim tak resmi
+C. Menolak halus dan menegaskan layanan gratis
+D. Menolak
+E. Menerima dan meminta lagi
+KUNCI: A=2 B=3 C=5 D=4 E=1
+
+96. [TKP] Informasi layanan sering ditanyakan berulang. Sikap Anda ...
+A. Membuat panduan ringkas yang mudah diakses
+B. Menjawab satu per satu
+C. Menyuruh mencari sendiri
+D. Menempel pengumuman
+E. Tidak menjawab
+KUNCI: A=5 B=3 C=2 D=4 E=1
+
+97. [TKP] Keputusan tim merugikan warga tertentu. Sikap Anda ...
+A. Menyampaikan keberatan
+B. Membocorkannya ke luar
+C. Menyampaikan dampaknya dengan data dan usul alternatif
+D. Diam karena sudah diputuskan
+E. Menunggu keluhan datang
+KUNCI: A=4 B=1 C=5 D=2 E=3
+
+98. [TKP] Rekan junior melakukan kesalahan. Sikap Anda ...
+A. Melaporkannya langsung
+B. Membimbing dan menunjukkan cara yang benar
+C. Memarahinya di depan umum
+D. Memperbaiki bersama
+E. Memperbaikinya sendiri diam-diam
+KUNCI: A=2 B=5 C=1 D=4 E=3
+
+99. [TKP] Berkas penting hampir hilang karena penyimpanan berantakan. Sikap Anda ...
+A. Menata arsip bagian sendiri
+B. Menunggu jadwal beres-beres
+C. Menata sistem arsip dan mengajak tim menerapkannya
+D. Tidak peduli
+E. Melapor ke petugas arsip
+KUNCI: A=4 B=2 C=5 D=1 E=3
+
+100. [TKP] Anda ditugaskan lembur saat ada rencana pribadi. Sikap Anda ...
+A. Mendahulukan tugas mendesak dan menjadwal ulang rencana
+B. Meminta rekan berbagi tugas
+C. Pergi tanpa memberi tahu
+D. Menyelesaikan secepatnya lalu pergi
+E. Mengerjakan asal selesai
+KUNCI: A=5 B=3 C=1 D=4 E=2
+
+101. [TKP] Ada saran dari warga yang masuk akal. Sikap Anda ...
+A. Menjawab sekadarnya
+B. Menyimpannya
+C. Meneruskan ke atasan
+D. Menolak
+E. Mencatat dan meneruskannya disertai analisis
+KUNCI: A=2 B=3 C=4 D=1 E=5
+
+102. [TKP] Rekan menyebarkan lelucon yang merendahkan suku tertentu. Sikap Anda ...
+A. Diam saja
+B. Menegur sopan dan mengingatkan dampaknya
+C. Tidak ikut tertawa dan bicara secara pribadi
+D. Ikut menyebarkan
+E. Ikut tertawa
+KUNCI: A=3 B=5 C=4 D=1 E=2
+
+103. [TKP] Alat kantor rusak karena kelalaian Anda. Sikap Anda ...
+A. Melapor jujur dan bertanggung jawab
+B. Memperbaikinya lalu melapor
+C. Memperbaiki diam-diam
+D. Menunggu ketahuan
+E. Menyalahkan orang lain
+KUNCI: A=5 B=4 C=3 D=2 E=1
+
+104. [TKP] Proyek lintas unit tidak ada yang memimpin koordinasi. Sikap Anda ...
+A. Menunggu unit lain
+B. Meminta atasan menunjuk koordinator
+C. Tidak ikut
+D. Berinisiatif mengusulkan jadwal dan pembagian peran
+E. Mengerjakan bagian sendiri
+KUNCI: A=3 B=4 C=1 D=5 E=2
+
+105. [TKP] Anda diminta mempelajari aturan yang tebal dalam waktu singkat. Sikap Anda ...
+A. Membaca daftar isi saja
+B. Membaca bagian pokok, membuat ringkasan, dan berdiskusi
+C. Tidak membacanya
+D. Membaca bertahap
+E. Meminta rekan menjelaskan semuanya
+KUNCI: A=3 B=5 C=1 D=4 E=2
+
+106. [TKP] Keluarga meminta bantuan lewat jabatan Anda. Sikap Anda ...
+A. Memakai jabatan sepenuhnya
+B. Menolak halus
+C. Menolak dengan menjelaskan larangan penyalahgunaan wewenang
+D. Membantu sedikit
+E. Menyuruhnya mengikuti jalur biasa tanpa penjelasan
+KUNCI: A=1 B=4 C=5 D=2 E=3
+
+107. [TKP] Hasil kerja tim dinilai buruk. Sikap Anda ...
+A. Memperbaiki bagian sendiri
+B. Mengevaluasi bersama dan menyusun perbaikan
+C. Menunggu keputusan atasan
+D. Menyalahkan tim
+E. Membela diri
+KUNCI: A=4 B=5 C=3 D=1 E=2
+
+108. [TKP] Pemohon bertanya hal di luar wewenang Anda. Sikap Anda ...
+A. Mengantar atau mengarahkan jelas ke petugas yang tepat
+B. Memberi nomor layanan terkait
+C. Mengabaikan
+D. Menjawab dengan menebak
+E. Menyuruhnya bertanya di depan
+KUNCI: A=5 B=4 C=1 D=2 E=3
+
+109. [TKP] Anda merasa jenuh dan mulai sering salah. Sikap Anda ...
+A. Mengerjakan pelan saja
+B. Menunda pekerjaan
+C. Mengatur ulang ritme kerja dan meminta masukan
+D. Membolos
+E. Beristirahat sesuai jam lalu lanjut
+KUNCI: A=3 B=2 C=5 D=1 E=4
+
+110. [TKP] Rekan akan pensiun dan memegang banyak pengetahuan penting. Sikap Anda ...
+A. Bertanya hal yang Anda perlukan
+B. Menunggu pengganti
+C. Tidak peduli
+D. Meminta ia menulis catatan
+E. Mengusulkan alih pengetahuan dan mendokumentasikannya
+KUNCI: A=4 B=2 C=1 D=3 E=5
