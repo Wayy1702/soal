@@ -1,18 +1,7 @@
 {
-  "version": 1,
+  "version": 2,
   "soal": [
-    {
-      "title": "SKDCPNS1",
-      "url": "https://raw.githubusercontent.com/Wayy1702/soal/main/SKDCPNS1.txt"
-    },
-    {
-      "title": "SKDCPNS2",
-      "url": "https://raw.githubusercontent.com/Wayy1702/soal/main/skd-cpns-paket2.txt"
-    },
-    {
-      "title": "Tryout 2",
-      "url": "https://raw.githubusercontent.com/Wayy1702/soal/main/tryout1.pdf",
-      "kunci": "https://raw.githubusercontent.com/Wayy1702/soal/main/tryout1.kunci.txt"
-    }
+    { "title": "SKDCPNS{n}", "url": "https://raw.githubusercontent.com/Wayy1702/soal/main/SKDCPNS{n}.txt", "dari": 1, "sampai": 10 },
+    { "title": "Tryout {n}", "url": "https://raw.githubusercontent.com/Wayy1702/soal/main/tryout{n}.pdf", "dari": 1, "sampai": 10 }
   ]
 }
